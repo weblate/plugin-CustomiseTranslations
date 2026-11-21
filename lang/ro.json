@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Puteți modifica traducerile introducând cheia (de ex. 'PrivacyManager_TermsAndConditions') în prima coloană și scriind înlocuirea în caseta de text.",
+        "InvalidKey": "Cheia de traducere '%s' nu există.",
+        "InvalidPlugin": "Pluginul '%s' nu există.",
+        "MisingUnderscore": "Vă rugăm să formatați cheia astfel: 'PluginName_TranslationKey'.",
+        "Replacement": "Înlocuire",
+        "TranslationKey": "Cheie de traducere"
+    }
+}
