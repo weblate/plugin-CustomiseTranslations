@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Du kan ændre oversættelser ved at indtaste nøglen (f.eks. 'PrivacyManager_TermsAndConditions') i den første kolonne og skrive din erstatning i tekstfeltet.",
+        "InvalidKey": "Oversættelsesnøglen '%s' findes ikke.",
+        "InvalidPlugin": "Pluginet '%s' findes ikke.",
+        "MisingUnderscore": "Formatér nøglen sådan: 'PluginName_TranslationKey'.",
+        "Replacement": "Erstatning",
+        "TranslationKey": "Oversættelsesnøgle"
+    }
+}
