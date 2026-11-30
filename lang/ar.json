@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "يمكنك تعديل الترجمات بإدخال المفتاح (مثل 'PrivacyManager_TermsAndConditions') في العمود الأول وكتابة النص البديل في مربع النص.",
+        "InvalidKey": "مفتاح الترجمة '%s' غير موجود.",
+        "InvalidPlugin": "الإضافة '%s' غير موجودة.",
+        "MisingUnderscore": "يُرجى تنسيق المفتاح بهذا الشكل: 'PluginName_TranslationKey'.",
+        "Replacement": "النص البديل",
+        "TranslationKey": "مفتاح الترجمة"
+    }
+}
