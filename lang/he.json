@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "אפשר לשנות תרגומים באמצעות הזנת המפתח (למשל, 'PrivacyManager_TermsAndConditions') בעמודה הראשונה וכתיבת הטקסט החלופי בתיבת הטקסט.",
+        "InvalidKey": "מפתח התרגום '%s' אינו קיים.",
+        "InvalidPlugin": "התוסף '%s' אינו קיים.",
+        "MisingUnderscore": "יש לעצב את המפתח כך: 'PluginName_TranslationKey'.",
+        "Replacement": "טקסט חלופי",
+        "TranslationKey": "מפתח תרגום"
+    }
+}
