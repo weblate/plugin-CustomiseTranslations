@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Bạn có thể sửa bản dịch bằng cách nhập khóa (ví dụ: 'PrivacyManager_TermsAndConditions') vào cột đầu tiên và viết nội dung thay thế vào hộp văn bản.",
+        "InvalidKey": "Khóa bản dịch '%s' không tồn tại.",
+        "InvalidPlugin": "Tiện ích '%s' không tồn tại.",
+        "MisingUnderscore": "Vui lòng định dạng khóa như sau: 'PluginName_TranslationKey'.",
+        "Replacement": "Nội dung thay thế",
+        "TranslationKey": "Khóa bản dịch"
+    }
+}
