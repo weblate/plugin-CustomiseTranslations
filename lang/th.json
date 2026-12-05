@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "คุณสามารถแก้ไขคำแปลได้โดยป้อนคีย์ (เช่น 'PrivacyManager_TermsAndConditions') ในคอลัมน์แรก แล้วเขียนข้อความที่ต้องการใช้แทนในช่องข้อความ",
+        "InvalidKey": "ไม่มีคีย์คำแปล '%s'",
+        "InvalidPlugin": "ไม่มีปลั๊กอิน '%s'",
+        "MisingUnderscore": "โปรดจัดรูปแบบคีย์ดังนี้: 'PluginName_TranslationKey'",
+        "Replacement": "ข้อความแทนที่",
+        "TranslationKey": "คีย์คำแปล"
+    }
+}
