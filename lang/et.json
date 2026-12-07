@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Saad tõlkeid muuta, sisestades võtme (nt 'PrivacyManager_TermsAndConditions') esimesse veergu ja kirjutades tekstikasti oma asendusteksti.",
+        "InvalidKey": "Tõlkevõtit '%s' pole olemas.",
+        "InvalidPlugin": "Lisatarkvara '%s' pole olemas.",
+        "MisingUnderscore": "Vorminda võti järgmiselt: 'PluginName_TranslationKey'.",
+        "Replacement": "Asendustekst",
+        "TranslationKey": "Tõlkevõti"
+    }
+}
