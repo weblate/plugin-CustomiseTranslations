@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "A fordítások módosításához írja be a kulcsot, például „PrivacyManager_TermsAndConditions”, az első oszlopba, majd adja meg az új szöveget a szövegmezőben.",
+        "InvalidKey": "A(z) „%s” fordítási kulcs nem létezik.",
+        "InvalidPlugin": "A(z) „%s” bővítmény nem létezik.",
+        "MisingUnderscore": "A kulcsot a következő formátumban adja meg: „PluginName_TranslationKey”.",
+        "Replacement": "Helyettesítő szöveg",
+        "TranslationKey": "Fordítási kulcs"
+    }
+}
