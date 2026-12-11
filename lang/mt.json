@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Tista' timmodifika t-traduzzjonijiet billi ddaħħal iċ-ċavetta (eż. 'PrivacyManager_TermsAndConditions') fl-ewwel kolonna u tikteb is-sostituzzjoni tiegħek fil-kaxxa tat-test.",
+        "InvalidKey": "Iċ-ċavetta tat-traduzzjoni '%s' ma teżistix.",
+        "InvalidPlugin": "Il-plugin '%s' ma jeżistix.",
+        "MisingUnderscore": "Jekk jogħġbok ifformattja ċ-Ċavetta hekk: 'PluginName_TranslationKey'.",
+        "Replacement": "Sostituzzjoni",
+        "TranslationKey": "Ċavetta tat-Traduzzjoni"
+    }
+}
