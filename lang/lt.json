@@ -1,5 +1,10 @@
 {
     "CustomiseTranslations": {
-        "Replacement": "Pakeitimas"
+        "Description": "Galite keisti vertimus pirmame stulpelyje įvedę raktą (pavyzdžiui, 'PrivacyManager_TermsAndConditions') ir teksto laukelyje parašę pakaitinį tekstą.",
+        "InvalidKey": "Vertimo rakto „%s“ nėra.",
+        "InvalidPlugin": "Įskiepio „%s“ nėra.",
+        "MisingUnderscore": "Raktą pateikite tokiu formatu: 'PluginName_TranslationKey'.",
+        "Replacement": "Pakeitimas",
+        "TranslationKey": "Vertimo raktas"
     }
 }
