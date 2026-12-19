@@ -1,5 +1,10 @@
 {
     "CustomiseTranslations": {
-        "MisingUnderscore": "Пожалуйста отформатируйте ключ следующим образом: 'PluginName_TranslationKey'."
+        "Description": "Вы можете изменять переводы, вводя ключ (например, 'PrivacyManager_TermsAndConditions') в первом столбце и свой вариант в текстовом поле.",
+        "InvalidKey": "Ключ перевода '%s' не существует.",
+        "InvalidPlugin": "Плагин '%s' не существует.",
+        "MisingUnderscore": "Пожалуйста отформатируйте ключ следующим образом: 'PluginName_TranslationKey'.",
+        "Replacement": "Замена",
+        "TranslationKey": "Ключ перевода"
     }
 }
