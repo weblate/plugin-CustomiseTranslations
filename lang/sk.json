@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Preklady môžete upraviť zadaním kľúča (napríklad 'PrivacyManager_TermsAndConditions') do prvého stĺpca a náhradného textu do textového poľa.",
+        "InvalidKey": "Kľúč prekladu '%s' neexistuje.",
+        "InvalidPlugin": "Plugin '%s' neexistuje.",
+        "MisingUnderscore": "Zadajte kľúč v tomto formáte: 'PluginName_TranslationKey'.",
+        "Replacement": "Náhradný text",
+        "TranslationKey": "Kľúč prekladu"
+    }
+}
