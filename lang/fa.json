@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "می‌توانید با وارد کردن کلید (برای مثال 'PrivacyManager_TermsAndConditions') در ستون اول و نوشتن متن جایگزین در کادر متن، ترجمه‌ها را تغییر دهید.",
+        "InvalidKey": "کلید ترجمهٔ «%s» وجود ندارد.",
+        "InvalidPlugin": "افزونهٔ «%s» وجود ندارد.",
+        "MisingUnderscore": "لطفاً کلید را به این شکل بنویسید: 'PluginName_TranslationKey'.",
+        "Replacement": "جایگزین",
+        "TranslationKey": "کلید ترجمه"
+    }
+}
