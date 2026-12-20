@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Prevode lahko spremenite tako, da v prvi stolpec vnesete ključ (na primer 'PrivacyManager_TermsAndConditions'), v besedilno polje pa svoje nadomestno besedilo.",
+        "InvalidKey": "Prevajalski ključ »%s« ne obstaja.",
+        "InvalidPlugin": "Vtičnik »%s« ne obstaja.",
+        "MisingUnderscore": "Ključ oblikujte tako: 'PluginName_TranslationKey'.",
+        "Replacement": "Nadomestno besedilo",
+        "TranslationKey": "Prevajalski ključ"
+    }
+}
