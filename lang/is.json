@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Þú getur breytt þýðingum með því að slá lykilinn (t.d. 'PrivacyManager_TermsAndConditions') inn í fyrsta dálkinn og skrifa nýja textann í textareitinn.",
+        "InvalidKey": "Þýðingarlykillinn '%s' er ekki til.",
+        "InvalidPlugin": "Íbótin '%s' er ekki til.",
+        "MisingUnderscore": "Sniðaðu lykilinn svona: 'PluginName_TranslationKey'.",
+        "Replacement": "Nýr texti",
+        "TranslationKey": "Þýðingarlykill"
+    }
+}
