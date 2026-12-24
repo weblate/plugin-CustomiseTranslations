@@ -1,1 +1,10 @@
-{}
+{
+    "CustomiseTranslations": {
+        "Description": "Pode modificar as traducións introducindo a clave (p. ex. 'PrivacyManager_TermsAndConditions') na primeira columna e escribindo o texto de substitución no cadro de texto.",
+        "InvalidKey": "A clave de tradución '%s' non existe.",
+        "InvalidPlugin": "O complemento '%s' non existe.",
+        "MisingUnderscore": "Escriba a clave con este formato: 'PluginName_TranslationKey'.",
+        "Replacement": "Substitución",
+        "TranslationKey": "Clave de tradución"
+    }
+}
